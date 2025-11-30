@@ -1,0 +1,267 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  width: 100%;
+  background: rgb(243, 242, 242);
+  padding: 15px 20px;
+  overflow: hidden;  
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9;
+  letter-spacing: 5px;
+}
+
+nav .logo {
+  float: left;
+  letter-spacing: 3px;
+  font-size: 20px;
+}
+
+nav .menu {
+  float: right;
+}
+
+nav .menu a,
+nav .logo a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 12px;
+  font-size: 18px;
+  display: inline-block;
+  transition: 0.3s;
+}
+nav a:hover {
+  background: #ddd;
+}
+
+.sec1{
+    background-image: url(https://www.w3schools.com/w3images/architect.jpg);
+    height: 600px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.sec1 p{
+    text-align: center;
+    letter-spacing: 5px;
+    margin-bottom:-370px;
+    margin-right: -90px;
+    position: relative;
+    top:300px;
+    font-size: 30px; 
+    color: rgb(244, 243, 243); 
+    
+}
+
+.sec1 p .span1{
+    background-color: black;
+    color: white;
+    opacity: 0.7;
+}
+
+.h2{
+    margin-left: 20px;
+}
+.sec2 button{
+    width: 100px;
+    height: 30px;
+    background-color: black;
+    color: white;
+}
+.sec2 .div1{
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background-image: url(https://www.w3schools.com/w3images/house5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 20px;
+ 
+}
+
+.sec2 .div2 {
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background: url(https://www.w3schools.com/w3images/house2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left:390px;
+    margin-top:-250px ;
+}
+
+.sec2 .div3 {
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background: url(https://www.w3schools.com/w3images/house3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left:760px;
+    margin-top:-250px ;
+}
+
+.sec2 .div4 {
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background: url(https://www.w3schools.com/w3images/house4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left:1150px;
+    margin-top:-250px ;
+
+}
+
+.sec2 .div5{
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background-image: url(https://tse3.mm.bing.net/th/id/OIP.6QpXEuRbxUmhm2h0FfhEEgHaEK?pid=Api&P=0&h=180);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 20px;
+
+}
+
+.sec2 .div6 {
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background: url(https://illustrarch.com/wp-content/uploads/2025/01/American_House_Design_Style-3-min.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left:390px;
+    margin-top:-250px ;
+}
+
+.sec2 .div7 {
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background: url(https://cdn-5.urmy.net/images/plans/AMD/bulk/2378/22225-front-rendering.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left:760px;
+    margin-top:-250px ;
+}
+
+.sec2 .div8 {
+    border: 2px solid;
+    height: 250px;
+    width: 340px;
+    background: url(https://www.openhousedesigns.com/wp-content/uploads/2023/04/56_modern_house_exterior_design_best_of_modern_house_desig_39c2f8ea-8a65-4900-83b4-e5b7d5c0ca8c-1-1024x811.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left:1150px;
+    margin-top:-250px ;
+
+}
+
+.heading{
+    margin-left: 20px;
+}
+
+table{
+    width: 1500px;
+}
+table .td1{
+    height:250px;
+    width:300px;
+    background-image: url(https://www.w3schools.com/w3images/team2.jpg);
+    background-repeat: no-repeat;
+}
+
+
+table .td1 button{
+    height: 40px;
+    width: 300px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+table .td2{
+    height:250px;
+    width:300px;
+    background-image: url(https://www.w3schools.com/w3images/team1.jpg);
+    background-repeat: no-repeat;
+}
+
+
+table .td2 button{
+    height: 40px;
+    width: 300px;
+    font-size: 20px;
+    cursor: pointer;
+}
+    
+table .td3{
+    height:250px;
+    width:300px;
+    background-image:url(https://www.w3schools.com/w3images/team3.jpg);
+    background-repeat: no-repeat;
+}
+
+
+table .td3 button{
+    height: 40px;
+    width: 322px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+table .td4{
+    height:250px;
+    width:300px;
+    background-image: url(https://www.w3schools.com/w3images/team4.jpg);
+    background-repeat: no-repeat;
+}
+
+
+table .td4 button{
+    height: 40px;
+    width: 320px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.head{
+    text-align: center;
+}
+
+.para{
+    text-align: center;
+
+}
+.form1{
+    margin-left:20px;
+    text-align: center;
+}
+
+.form1 button{
+    background-color: black;
+    color: white;
+    width: 150px;
+}
+
+.sec3{
+    height: 500px;
+    background-image: url(https://www.tomorrowsworldtoday.com/wp-content/uploads/2022/08/Image3-12.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.final{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 60px;
+}
